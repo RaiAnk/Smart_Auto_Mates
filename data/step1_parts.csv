@@ -1,0 +1,66 @@
+part,name,path,faces,carriers,plane,cylinder,cone,sphere,freeform
+0,SOLID,01. Test00/01. Test00-01/SOLID,36,26,19,14,2,0,1
+1,01. Test00-02,01. Test00/01. Test00-02,69,51,58,11,0,0,0
+2,1610x38mm,01. Test00/Product1/1610x38mm,6,4,2,2,2,0,0
+3,COMPOUND,01. Test00/Product1/1 Groove SPZ Type 1/COMPOUND,33,24,11,12,10,0,0
+4,COMPOUND,01. Test00/Product2/M90S B34(ok)/COMPOUND,2831,1377,1675,590,165,50,351
+5,1 Groove SPZ Type 1,01. Test00/Product2/Product3/1 Groove SPZ Type 1,17,9,3,8,6,0,0
+6,1210 TL Ø20 PILOT BORE,01. Test00/Product2/Product3/1210 TL Ø20 PILOT BORE,18,10,2,9,7,0,0
+7,Main Body,01. Test00/TOS Svitavy 125/Assem1/Main Body,596,160,197,77,55,0,267
+8,Cover,01. Test00/TOS Svitavy 125/Assem1/Cover,157,61,69,86,0,0,2
+9,Adapter Plate,01. Test00/TOS Svitavy 125/Assem1/Adapter Plate,36,20,4,18,14,0,0
+10,Stud M8x32,01. Test00/TOS Svitavy 125/Assem1/Stud M8x32,511,5,2,49,6,0,454
+11,Stud M8x32,01. Test00/TOS Svitavy 125/Assem1/Stud M8x32#2,511,5,2,49,6,0,454
+12,Stud M8x32,01. Test00/TOS Svitavy 125/Assem1/Stud M8x32#3,511,5,2,49,6,0,454
+13,Stud M6x16,01. Test00/TOS Svitavy 125/Assem1/Stud M6x16,313,5,2,29,5,0,277
+14,Nut ISO 4032 - M8 - D - S-V1,01. Test00/TOS Svitavy 125/Assem1/Nut ISO 4032 - M8 - D - S-V1,62,26,8,14,40,0,0
+15,Nut ISO 4032 - M8 - D - S-V1,01. Test00/TOS Svitavy 125/Assem1/Nut ISO 4032 - M8 - D - S-V1#2,62,26,8,14,40,0,0
+16,Nut ISO 4032 - M8 - D - S-V1,01. Test00/TOS Svitavy 125/Assem1/Nut ISO 4032 - M8 - D - S-V1#3,62,26,8,14,40,0,0
+17,Spring Washer DIN 7980 M8,01. Test00/TOS Svitavy 125/Assem1/Spring Washer DIN 7980 M8,12,6,4,4,0,0,4
+18,Spring Washer DIN 7980 M8,01. Test00/TOS Svitavy 125/Assem1/Spring Washer DIN 7980 M8#2,12,6,4,4,0,0,4
+19,Spring Washer DIN 7980 M8,01. Test00/TOS Svitavy 125/Assem1/Spring Washer DIN 7980 M8#3,12,6,4,4,0,0,4
+20,Spring Washer DIN 7980 M8,01. Test00/TOS Svitavy 125/Assem1/Spring Washer DIN 7980 M8#4,12,6,4,4,0,0,4
+21,Spring Washer DIN 7980 M8,01. Test00/TOS Svitavy 125/Assem1/Spring Washer DIN 7980 M8#5,12,6,4,4,0,0,4
+22,Spring Washer DIN 7980 M8,01. Test00/TOS Svitavy 125/Assem1/Spring Washer DIN 7980 M8#6,12,6,4,4,0,0,4
+23,Retaining Pin,01. Test00/TOS Svitavy 125/Assem1/Retaining Pin,20,12,6,6,8,0,0
+24,Retaining Pin,01. Test00/TOS Svitavy 125/Assem1/Retaining Pin#2,20,12,6,6,8,0,0
+25,Retaining Pin,01. Test00/TOS Svitavy 125/Assem1/Retaining Pin#3,20,12,6,6,8,0,0
+26,Pinion M1.8 10T,01. Test00/TOS Svitavy 125/Assem1/Pinion M1.8 10T,257,127,29,80,96,0,52
+27,Pinion M1.8 10T,01. Test00/TOS Svitavy 125/Assem1/Pinion M1.8 10T#2,257,127,29,80,96,0,52
+28,Pinion M1.8 10T,01. Test00/TOS Svitavy 125/Assem1/Pinion M1.8 10T#3,257,127,29,80,96,0,52
+29,Label,01. Test00/TOS Svitavy 125/Assem1/Label,116,79,100,16,0,0,0
+30,Cap M6x10,01. Test00/TOS Svitavy 125/Assem1/Cap M6x10,186,18,10,42,17,0,117
+31,Cap M6x10,01. Test00/TOS Svitavy 125/Assem1/Cap M6x10#2,186,18,10,42,17,0,117
+32,Hex M8x25,01. Test00/TOS Svitavy 125/Assem1/Hex M8x25,254,25,29,43,4,0,178
+33,Hex M8x25,01. Test00/TOS Svitavy 125/Assem1/Hex M8x25#2,254,25,29,43,4,0,178
+34,Hex M8x25,01. Test00/TOS Svitavy 125/Assem1/Hex M8x25#3,254,25,29,43,4,0,178
+35,Scroll Plate,01. Test00/TOS Svitavy 125/Assem1/Scroll Plate,1929,17,47,10,99,0,1773
+36,Jaw 1 Internal,01. Test00/TOS Svitavy 125/Assem1/Jaw 1 Internal,127,93,46,55,16,0,10
+37,Jaw 2 Internal,01. Test00/TOS Svitavy 125/Assem1/Jaw 2 Internal,136,89,43,54,16,0,23
+38,Jaw 3 Internal,01. Test00/TOS Svitavy 125/Assem1/Jaw 3 Internal,143,89,42,55,16,0,30
+39,Key,01. Test00/TOS Svitavy 125/Assem1/Key,36,15,12,10,8,0,6
+40,01. Test00-05,01. Test00/01. Test00-05,18,13,18,0,0,0,0
+41,LeadScrew-20mm,01. Test00/LeadScrew-20mm,4,3,2,2,0,0,0
+42,01. Test00-06,01. Test00/01. Test00-06,95,74,95,0,0,0,0
+43,01. Test01-01,01. Test00/01. Test01/01. Test01-01,28,22,20,8,0,0,0
+44,01. Test01-02,01. Test00/01. Test01/01. Test01-02,56,38,40,16,0,0,0
+45,01. Test01-01,01. Test00/01. Test01/01. Test01-01#2,28,22,20,8,0,0,0
+46,01. Test00-03,01. Test00/01. Test01/01. Test00-03,10,10,6,4,0,0,0
+47,01. Test00-07,01. Test00/01. Test01/01. Test00-07,10,10,6,4,0,0,0
+48,01. Test00-08,01. Test00/01. Test01/01. Test00-08,18,14,6,12,0,0,0
+49,01. Test00-09,01. Test00/01. Test01/01. Test00-09,18,14,6,12,0,0,0
+50,01. Test00-17,01. Test00/01. Test01/01. Test00-17,6,6,6,0,0,0,0
+51,01. Test00-17,01. Test00/01. Test01/01. Test00-17#2,6,6,6,0,0,0,0
+52,01. Test00-17,01. Test00/01. Test01/01. Test00-17#3,6,6,6,0,0,0,0
+53,01. Test00-17,01. Test00/01. Test01/01. Test00-17#4,6,6,6,0,0,0,0
+54,01. Test00-17,01. Test00/01. Test01/01. Test00-17#5,6,6,6,0,0,0,0
+55,01. Test00-17,01. Test00/01. Test01/01. Test00-17#6,6,6,6,0,0,0,0
+56,01. Test00-17,01. Test00/01. Test01/01. Test00-17#7,6,6,6,0,0,0,0
+57,01. Test00-17,01. Test00/01. Test01/01. Test00-17#8,6,6,6,0,0,0,0
+58,Part1,01. Test00/Part1,6,6,6,0,0,0,0
+59,SOLID,01. Test00/01. Test00-12/SOLID,40,37,20,20,0,0,0
+60,SOLID,01. Test00/01. Test00-12/SOLID#2,40,37,20,20,0,0,0
+61,SOLID,01. Test00/01. Test00-13/SOLID,14,12,6,8,0,0,0
+62,SOLID,01. Test00/01. Test00-13/SOLID#2,14,12,6,8,0,0,0
+63,01. Test00-14,01. Test00/01. Test00-14,13,13,13,0,0,0,0
+64,01. Test00-15,01. Test00/01. Test00-15,20,12,4,8,8,0,0

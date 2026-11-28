@@ -1,0 +1,19 @@
+{
+ "guard": {
+  "on": true,
+  "pause_c": 96.0,
+  "resume_c": 71.0,
+  "cores": 4,
+  "threads": 2,
+  "pauses": 0,
+  "paused_s": 0.0,
+  "rests": 12,
+  "rested_s": 120.0,
+  "last": {
+   "gpu": 53.23,
+   "zone": 27.850000000000023
+  }
+ },
+ "engine": "cuda",
+ "wall_seconds": 318.1
+}

@@ -1,0 +1,4 @@
+match,part,faces,fit,gap_min_mm,gap_max_mm,coverage,contact_area_mm2,where,symmetric_poses
+1,Pinion M1.8 10T,"[3, 5, 7, 11]",clearance,0.2,0.2,0.859,254.78,already mated here,4
+2,Pinion M1.8 10T,"[3, 5, 7, 11]",clearance,0.2,0.2,0.875,254.78,free socket,4
+3,Pinion M1.8 10T,"[3, 5, 7, 11]",clearance,0.2,0.2,0.875,254.78,free socket,4

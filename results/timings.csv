@@ -1,0 +1,9 @@
+step,work_seconds,wall_seconds
+1 load and reduce,18.34,28.34
+2 build the template,0.12,0.12
+3 invariant-pruned search,2.5,2.5
+"4 solve the pose, check gaps",3.21,3.21
+5 explore the freedom,9.9,19.9
+6 collision and seating,149.52,239.52
+7 exact overlap,4.26,14.26
+8 classify and report,8.8,8.8

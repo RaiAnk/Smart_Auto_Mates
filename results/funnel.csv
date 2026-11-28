@@ -1,0 +1,12 @@
+stage,count
+faces in the assembly,10835.0
+carriers (surfaces),3183.0
+assignments by kind and size alone,842482944961.0
+"after angles, distances, locality",2416.0
+poses solved,2416.0
+pass the gap check (distinct),656.0
+positions explored along the freedom,508816.0
+poses with every surface touching,175.0
+poses with a collision-free position,24.0
+positions passing the overlap check,12.0
+mates reported,3.0

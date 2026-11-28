@@ -1,0 +1,2481 @@
+part,name,source,status,gap_min,gap_max,fit
+0,SOLID,as placed,no surface there,,,
+1,01. Test00-02,as placed,no surface there,,,
+2,1610x38mm,as placed,no surface there,,,
+3,COMPOUND,as placed,no surface there,,,
+4,COMPOUND,as placed,no surface there,,,
+5,1 Groove SPZ Type 1,as placed,no surface there,,,
+6,1210 TL Ø20 PILOT BORE,as placed,no surface there,,,
+7,Main Body,as placed,no surface there,,,
+8,Cover,as placed,no surface there,,,
+9,Adapter Plate,as placed,no surface there,,,
+10,Stud M8x32,as placed,no surface there,,,
+11,Stud M8x32,as placed,no surface there,,,
+12,Stud M8x32,as placed,no surface there,,,
+13,Stud M6x16,as placed,no surface there,,,
+14,Nut ISO 4032 - M8 - D - S-V1,as placed,no surface there,,,
+15,Nut ISO 4032 - M8 - D - S-V1,as placed,no surface there,,,
+16,Nut ISO 4032 - M8 - D - S-V1,as placed,no surface there,,,
+17,Spring Washer DIN 7980 M8,as placed,no surface there,,,
+18,Spring Washer DIN 7980 M8,as placed,no surface there,,,
+19,Spring Washer DIN 7980 M8,as placed,no surface there,,,
+20,Spring Washer DIN 7980 M8,as placed,no surface there,,,
+21,Spring Washer DIN 7980 M8,as placed,no surface there,,,
+22,Spring Washer DIN 7980 M8,as placed,no surface there,,,
+23,Retaining Pin,as placed,no surface there,,,
+24,Retaining Pin,as placed,no surface there,,,
+25,Retaining Pin,as placed,no surface there,,,
+26,Pinion M1.8 10T,as placed,posed,0.19999999999999574,0.20000000000000995,clearance
+27,Pinion M1.8 10T,as placed,no surface there,,,
+28,Pinion M1.8 10T,as placed,no surface there,,,
+29,Label,as placed,no surface there,,,
+30,Cap M6x10,as placed,no surface there,,,
+31,Cap M6x10,as placed,no surface there,,,
+32,Hex M8x25,as placed,no surface there,,,
+33,Hex M8x25,as placed,no surface there,,,
+34,Hex M8x25,as placed,no surface there,,,
+35,Scroll Plate,as placed,no surface there,,,
+36,Jaw 1 Internal,as placed,no surface there,,,
+37,Jaw 2 Internal,as placed,no surface there,,,
+38,Jaw 3 Internal,as placed,no surface there,,,
+40,01. Test00-05,as placed,no surface there,,,
+41,LeadScrew-20mm,as placed,no surface there,,,
+42,01. Test00-06,as placed,no surface there,,,
+43,01. Test01-01,as placed,no surface there,,,
+44,01. Test01-02,as placed,no surface there,,,
+45,01. Test01-01,as placed,no surface there,,,
+46,01. Test00-03,as placed,no surface there,,,
+47,01. Test00-07,as placed,no surface there,,,
+48,01. Test00-08,as placed,no surface there,,,
+49,01. Test00-09,as placed,no surface there,,,
+50,01. Test00-17,as placed,no surface there,,,
+51,01. Test00-17,as placed,no surface there,,,
+52,01. Test00-17,as placed,no surface there,,,
+53,01. Test00-17,as placed,no surface there,,,
+54,01. Test00-17,as placed,no surface there,,,
+55,01. Test00-17,as placed,no surface there,,,
+56,01. Test00-17,as placed,no surface there,,,
+57,01. Test00-17,as placed,no surface there,,,
+58,Part1,as placed,no surface there,,,
+59,SOLID,as placed,no surface there,,,
+60,SOLID,as placed,no surface there,,,
+61,SOLID,as placed,no surface there,,,
+62,SOLID,as placed,no surface there,,,
+63,01. Test00-14,as placed,no surface there,,,
+64,01. Test00-15,as placed,no surface there,,,
+4,COMPOUND,search,posed,0.09999999999988063,0.4480762113553851,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.44807621135504405,clearance
+4,COMPOUND,search,posed,0.09999999999988063,0.4480762113551293,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.44807621135541353,clearance
+4,COMPOUND,search,posed,0.3500000000000014,0.44807621135541353,clearance
+4,COMPOUND,search,posed,0.349999999999973,0.44807621135518616,clearance
+4,COMPOUND,search,posed,0.3500000000000014,0.44807621135501563,clearance
+4,COMPOUND,search,posed,0.3499999999999659,0.4480762113553851,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.35000000000003695,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.35000000000002274,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.35000000000003695,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.3500000000000085,clearance
+4,COMPOUND,search,posed,0.34999999999993747,0.4480762113553851,clearance
+4,COMPOUND,search,posed,0.3499999999999659,0.44807621135504405,clearance
+4,COMPOUND,search,posed,0.34999999999993747,0.4480762113551293,clearance
+4,COMPOUND,search,posed,0.3499999999999659,0.44807621135541353,clearance
+4,COMPOUND,search,posed,0.09999999999993747,0.35000000000005116,clearance
+4,COMPOUND,search,posed,0.09999999999993747,0.3500000000000796,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.35000000000005116,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.3500000000000796,clearance
+4,COMPOUND,search,posed,0.34999999999993747,0.4480762113553851,clearance
+4,COMPOUND,search,posed,0.34999999999990905,0.4480762113551293,clearance
+4,COMPOUND,search,posed,0.34999999999993747,0.44807621135501563,clearance
+4,COMPOUND,search,posed,0.34999999999990905,0.4480762113554988,clearance
+4,COMPOUND,search,posed,0.09999999999993747,0.4480762113553851,clearance
+4,COMPOUND,search,posed,0.3499999999999943,0.4480762113553851,clearance
+4,COMPOUND,search,posed,0.34999999999990905,0.44807621135544196,clearance
+4,COMPOUND,search,posed,0.3499999999999659,0.44807621135541353,clearance
+4,COMPOUND,search,posed,0.3499999999999659,0.44807621135541353,clearance
+4,COMPOUND,search,posed,0.4480762113553851,0.9750000000000512,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.4480762113553851,clearance
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,posed,0.34999999999990905,0.4480762113553851,clearance
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,posed,0.4480762113553851,0.975000000000044,clearance
+4,COMPOUND,search,posed,0.3499999999999659,0.44807621135541353,clearance
+4,COMPOUND,search,posed,0.4480762113553567,0.8500000000000156,clearance
+4,COMPOUND,search,posed,0.4480762113553851,0.850000000000037,clearance
+4,COMPOUND,search,posed,0.4480762113553567,0.9750000000000512,clearance
+4,COMPOUND,search,posed,0.4480762113553851,0.9750000000000085,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.44807621135501563,clearance
+4,COMPOUND,search,posed,0.34999999999993037,0.44807621135515774,clearance
+4,COMPOUND,search,posed,0.3499999999999659,0.4480762113551293,clearance
+4,COMPOUND,search,posed,0.3499999999998238,0.44807621135501563,clearance
+4,COMPOUND,search,posed,0.3499999999998522,0.4480762113551009,clearance
+4,COMPOUND,search,posed,0.4480762113548451,0.975000000000108,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.4480762113552146,clearance
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,posed,0.3499999999999943,0.4480762113551293,clearance
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,posed,0.44807621135490194,0.9750000000000725,clearance
+4,COMPOUND,search,posed,0.3499999999999517,0.4480762113551293,clearance
+4,COMPOUND,search,posed,0.44807621135490194,0.8500000000000938,clearance
+4,COMPOUND,search,posed,0.44807621135490194,0.850000000000037,clearance
+4,COMPOUND,search,posed,0.44807621135490194,0.9749999999999943,clearance
+4,COMPOUND,search,posed,0.4480762113549588,0.9750000000001009,clearance
+4,COMPOUND,search,posed,0.09999999999988063,0.44807621135515774,clearance
+4,COMPOUND,search,posed,0.3499999999999517,0.4480762113551009,clearance
+4,COMPOUND,search,posed,0.34999999999990905,0.4480762113551009,clearance
+4,COMPOUND,search,posed,0.34999999999993747,0.44807621135501563,clearance
+4,COMPOUND,search,posed,0.3499999999999659,0.44807621135515774,clearance
+4,COMPOUND,search,posed,0.44807621135493036,0.9749999999999943,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.4480762113551009,clearance
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,posed,0.34999999999988063,0.44807621135515774,clearance
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,posed,0.44807621135493036,0.975000000000044,clearance
+4,COMPOUND,search,posed,0.3499999999999659,0.4480762113551009,clearance
+4,COMPOUND,search,posed,0.44807621135493036,0.8500000000000156,clearance
+4,COMPOUND,search,posed,0.4480762113549872,0.850000000000037,clearance
+4,COMPOUND,search,posed,0.44807621135490194,0.9750000000000512,clearance
+4,COMPOUND,search,posed,0.44807621135490194,0.9750000000000085,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.4480762113554988,clearance
+4,COMPOUND,search,posed,0.3499999999999446,0.44807621135555564,clearance
+4,COMPOUND,search,posed,0.3499999999999659,0.4480762113554988,clearance
+4,COMPOUND,search,posed,0.3499999999998522,0.4480762113554988,clearance
+4,COMPOUND,search,posed,0.34999999999988063,0.4480762113554988,clearance
+4,COMPOUND,search,posed,0.4480762113552714,0.9750000000000796,clearance
+4,COMPOUND,search,posed,0.09999999999993747,0.44807621135555564,clearance
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,posed,0.3499999999999943,0.4480762113554988,clearance
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,posed,0.4480762113552146,0.9750000000000725,clearance
+4,COMPOUND,search,posed,0.3499999999999517,0.4480762113554988,clearance
+4,COMPOUND,search,posed,0.4480762113552146,0.8500000000000796,clearance
+4,COMPOUND,search,posed,0.4480762113552714,0.850000000000037,clearance
+4,COMPOUND,search,posed,0.4480762113552714,0.9749999999999943,clearance
+4,COMPOUND,search,posed,0.4480762113552714,0.9750000000000867,clearance
+4,COMPOUND,search,posed,0.34999999999993747,0.44807621135541353,clearance
+4,COMPOUND,search,posed,0.34999999999990905,0.44807621135518616,clearance
+4,COMPOUND,search,posed,0.34999999999993747,0.44807621135501563,clearance
+4,COMPOUND,search,posed,0.34999999999990905,0.4480762113553851,clearance
+4,COMPOUND,search,posed,0.09999999999993747,0.35000000000005116,clearance
+4,COMPOUND,search,posed,0.09999999999993747,0.35000000000005116,clearance
+4,COMPOUND,search,posed,0.09999999999985221,0.3500000000000796,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.35000000000005116,clearance
+4,COMPOUND,search,posed,0.44807621135532827,0.9750000000000227,clearance
+4,COMPOUND,search,posed,0.4480762113548167,0.9750000000000512,clearance
+4,COMPOUND,search,posed,0.44807621135501563,0.9750000000000227,clearance
+4,COMPOUND,search,posed,0.4480762113553567,0.9750000000000512,clearance
+4,COMPOUND,search,posed,0.09999999999993747,0.9750000000000512,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.9750000000000227,clearance
+4,COMPOUND,search,posed,0.09999999999985221,0.9750000000000512,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.9750000000000227,clearance
+4,COMPOUND,search,posed,0.09999999999993747,0.44807621135541353,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.44807621135518616,clearance
+4,COMPOUND,search,posed,0.09999999999993747,0.44807621135501563,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.4480762113553851,clearance
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,posed,0.34999999999990905,0.4480762113553851,clearance
+4,COMPOUND,search,posed,0.34999999999993747,0.44807621135504405,clearance
+4,COMPOUND,search,posed,0.34999999999990905,0.4480762113551293,clearance
+4,COMPOUND,search,posed,0.34999999999993747,0.44807621135541353,clearance
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,gap out of range,,,
+4,COMPOUND,search,posed,0.4480762113553567,0.975000000000044,clearance
+4,COMPOUND,search,posed,0.4480762113549872,0.9750000000000156,clearance
+4,COMPOUND,search,posed,0.4480762113548735,0.975000000000037,clearance
+4,COMPOUND,search,posed,0.4480762113553567,0.9750000000000156,clearance
+4,COMPOUND,search,posed,0.09999999999993747,0.9750000000000085,clearance
+4,COMPOUND,search,posed,0.09999999999988063,0.9750000000000156,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.9750000000000014,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.9750000000000227,clearance
+4,COMPOUND,search,posed,0.34999999999992326,0.4480762113553851,clearance
+4,COMPOUND,search,posed,0.3499999999999517,0.44807621135504405,clearance
+4,COMPOUND,search,posed,0.34999999999993037,0.4480762113551293,clearance
+4,COMPOUND,search,posed,0.3499999999999517,0.44807621135541353,clearance
+4,COMPOUND,search,posed,0.09999999999993747,0.35000000000003695,clearance
+4,COMPOUND,search,posed,0.09999999999988063,0.35000000000005116,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.35000000000003695,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.35000000000005116,clearance
+4,COMPOUND,search,posed,0.44807621135532827,0.8500000000000085,clearance
+4,COMPOUND,search,posed,0.4480762113548167,0.8500000000000227,clearance
+4,COMPOUND,search,posed,0.44807621135501563,0.8500000000000085,clearance
+4,COMPOUND,search,posed,0.4480762113553567,0.8500000000000298,clearance
+4,COMPOUND,search,posed,0.4480762113553567,0.8500000000000227,clearance
+4,COMPOUND,search,posed,0.4480762113549872,0.8500000000000085,clearance
+4,COMPOUND,search,posed,0.4480762113548735,0.8500000000000156,clearance
+4,COMPOUND,search,posed,0.4480762113553567,0.8500000000000085,clearance
+4,COMPOUND,search,posed,0.4480762113553567,0.975000000000108,clearance
+4,COMPOUND,search,posed,0.4480762113549872,0.9750000000000796,clearance
+4,COMPOUND,search,posed,0.4480762113548735,0.975000000000108,clearance
+4,COMPOUND,search,posed,0.4480762113553567,0.9750000000000796,clearance
+4,COMPOUND,search,posed,0.09999999999993747,0.9750000000000796,clearance
+4,COMPOUND,search,posed,0.09999999999993747,0.975000000000108,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.9750000000000796,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.975000000000108,clearance
+4,COMPOUND,search,posed,0.09999999999999432,0.35000000000006537,clearance
+4,COMPOUND,search,posed,0.09999999999999432,0.35000000000002274,clearance
+4,COMPOUND,search,posed,0.09999999999988063,0.3500000000000796,clearance
+4,COMPOUND,search,posed,0.09999999999999432,0.9750000000000227,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.975000000000037,clearance
+4,COMPOUND,search,posed,0.09999999999985221,0.35000000000002984,clearance
+4,COMPOUND,search,posed,0.09999999999988063,0.9749999999999943,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.9750000000000583,clearance
+4,COMPOUND,search,posed,0.44807621135532827,0.9750000000000014,clearance
+4,COMPOUND,search,posed,0.4480762113548167,0.9750000000000227,clearance
+4,COMPOUND,search,posed,0.44807621135501563,0.9750000000000014,clearance
+4,COMPOUND,search,posed,0.4480762113553567,0.9750000000000298,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.9750000000000227,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.9750000000000085,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.975000000000037,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.9750000000000014,clearance
+4,COMPOUND,search,posed,0.09999999999999432,0.3500000000000085,clearance
+4,COMPOUND,search,posed,0.10000000000002274,0.35000000000002274,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.35000000000002274,clearance
+4,COMPOUND,search,posed,0.09999999999988063,0.9750000000000512,clearance
+4,COMPOUND,search,posed,0.10000000000002274,0.975000000000037,clearance
+4,COMPOUND,search,posed,0.10000000000002274,0.35000000000002274,clearance
+4,COMPOUND,search,posed,0.10000000000002274,0.9750000000000227,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.9750000000000156,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.35000000000006537,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.35000000000002274,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.35000000000005116,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.975000000000108,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.9750000000001222,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.3500000000000725,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.9749999999999943,clearance
+4,COMPOUND,search,posed,0.0999999999999659,0.975000000000044,clearance
+4,COMPOUND,search,posed,0.09999999999985221,0.35000000000002984,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.3500000000000796,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.3499999999999943,clearance
+4,COMPOUND,search,posed,0.09999999999985221,0.9749999999999943,clearance
+4,COMPOUND,search,posed,0.09999999999985221,0.9750000000000512,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.35000000000006537,clearance
+4,COMPOUND,search,posed,0.09999999999985221,0.9750000000000796,clearance
+4,COMPOUND,search,posed,0.09999999999990905,0.975000000000037,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.3338910662660606,clearance
+7,Main Body,search,posed,0.03629133022344888,0.33389106626606946,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.3338910662660606,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.3338910662660606,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.33389106626606946,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.33389106626606946,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.33389106626606946,clearance
+7,Main Body,search,posed,-0.016623711378507267,0.3338910662660499,clearance
+7,Main Body,search,posed,0.036291330223427565,0.33389106626606413,clearance
+7,Main Body,search,posed,-0.0059922680608224255,0.333891066266057,clearance
+7,Main Body,search,posed,0.0036726804014577397,0.33389106626605347,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.036291330223427565,0.33389106626606413,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378507267,0.3338910662660499,clearance
+7,Main Body,search,same pose again,0.036291330223427565,0.33389106626606413,clearance
+7,Main Body,search,posed,0.014304123673824165,0.3338910662660606,clearance
+7,Main Body,search,same pose again,-0.0059922680608224255,0.333891066266057,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060779793,0.33389106626607123,clearance
+7,Main Body,search,posed,0.014304123673881008,0.33389106626608545,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.33389106626607123,clearance
+7,Main Body,search,posed,0.06842783502482064,0.3338910662660677,clearance
+7,Main Body,search,posed,0.0036726804014861614,0.33389106626607834,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.33389106626607123,clearance
+7,Main Body,search,same pose again,0.0036726804014861614,0.33389106626607834,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.3338910662660499,clearance
+7,Main Body,search,same pose again,0.036291330223427565,0.33389106626606413,clearance
+7,Main Body,search,same pose again,-0.0059922680608224255,0.333891066266057,clearance
+7,Main Body,search,same pose again,0.0036726804014577397,0.33389106626605347,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502482064,0.3338910662660677,clearance
+7,Main Body,search,posed,0.06842783502481353,0.3338910662660606,clearance
+7,Main Body,search,same pose again,0.06842783502481353,0.3338910662660606,clearance
+7,Main Body,search,posed,-0.016623711378514372,0.33389106626606946,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.11638865319129721,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319129721,clearance
+7,Main Body,search,posed,-0.016623711378493056,0.33384999342665367,clearance
+7,Main Body,search,posed,-0.016623711378493056,0.11638865319130431,clearance
+7,Main Body,search,posed,-0.016623711378478845,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859855524,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.6376932989491166,clearance
+7,Main Body,search,posed,-0.016623711378478845,0.3042525772912583,clearance
+7,Main Body,search,posed,-0.016623711378478845,0.3042525772912583,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859855524,clearance
+7,Main Body,search,posed,-0.016623711378493056,0.9474807799211611,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859855524,clearance
+7,Main Body,search,posed,-0.016623711378478845,0.33389106626608367,clearance
+7,Main Body,search,posed,-0.016623711378493056,0.051030927859883946,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.051030927859883946,clearance
+7,Main Body,search,posed,-0.016623711378507267,0.9474807799211895,clearance
+7,Main Body,search,posed,-0.016623711378478845,0.7237113402025628,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.11638865319130431,clearance
+7,Main Body,search,posed,-0.01662371137848595,0.33384999342665367,clearance
+7,Main Body,search,posed,-0.01662371137848595,0.6376932989491308,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.051030927859883946,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.051030927859883946,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.7237113402025628,clearance
+7,Main Body,search,posed,0.03629133022346309,0.33389106626606235,clearance
+7,Main Body,search,posed,0.0362913302234773,0.1163886531912901,clearance
+7,Main Body,search,same pose again,0.0362913302234773,0.1163886531912901,clearance
+7,Main Body,search,posed,0.0362913302234702,0.33384999342665367,clearance
+7,Main Body,search,posed,0.03629133022346309,0.1163886531912901,clearance
+7,Main Body,search,posed,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,posed,0.036291330223441776,0.6376932989491166,clearance
+7,Main Body,search,posed,0.03629133022344888,0.3042525772912441,clearance
+7,Main Body,search,posed,0.03629133022344888,0.3042525772912512,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,posed,0.03629133022346309,0.9474807799211611,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,posed,0.036291330223441776,0.33389106626607656,clearance
+7,Main Body,search,posed,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,posed,0.03629133022346309,0.9474807799211895,clearance
+7,Main Body,search,posed,0.03629133022346309,0.7237113402025628,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.1163886531912901,clearance
+7,Main Body,search,posed,0.0362913302234702,0.33384999342665367,clearance
+7,Main Body,search,posed,0.036291330223455986,0.6376932989491308,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,posed,0.0362913302234702,0.7237113402025628,clearance
+7,Main Body,search,same pose again,-0.016623711378514372,0.33389106626606946,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319129721,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319129721,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.33384999342665367,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.11638865319130431,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.6376932989491166,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.3042525772912583,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.3042525772912583,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.9474807799211611,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.33389106626608367,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.051030927859883946,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.051030927859883946,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.9474807799211895,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.7237113402025628,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.11638865319130431,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.33384999342665367,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.6376932989491308,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.051030927859883946,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.051030927859883946,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.7237113402025628,clearance
+7,Main Body,search,same pose again,-0.016623711378514372,0.33389106626606946,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319129721,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319129721,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.33384999342665367,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.11638865319130431,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.6376932989491166,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.3042525772912583,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.3042525772912583,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.9474807799211611,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.33389106626608367,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.051030927859883946,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.051030927859883946,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.9474807799211895,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.7237113402025628,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.11638865319130431,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.33384999342665367,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.6376932989491308,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.051030927859883946,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.051030927859883946,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.7237113402025628,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.11638865319129899,clearance
+7,Main Body,search,posed,0.03629133022344888,0.11638865319129721,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319129899,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319129899,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319129721,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319129721,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319129721,clearance
+7,Main Body,search,posed,-0.016623711378535688,0.11638865319127589,clearance
+7,Main Body,search,posed,0.03629133022343467,0.11638865319128477,clearance
+7,Main Body,search,posed,-0.005992268060786898,0.11638865319126701,clearance
+7,Main Body,search,posed,0.003672680401479056,0.11638865319127234,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022343467,0.11638865319128477,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378535688,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.03629133022343467,0.11638865319128477,clearance
+7,Main Body,search,posed,0.014304123673838376,0.11638865319127056,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319126701,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060786898,0.11638865319129721,clearance
+7,Main Body,search,posed,0.014304123673881008,0.11638865319130787,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319129721,clearance
+7,Main Body,search,posed,0.06842783502482774,0.11638865319130076,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.11638865319129899,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319129721,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.11638865319129899,clearance
+7,Main Body,search,same pose again,-0.016623711378535688,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.03629133022343467,0.11638865319128477,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319126701,clearance
+7,Main Body,search,same pose again,0.003672680401479056,0.11638865319127234,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502482774,0.11638865319130076,clearance
+7,Main Body,search,posed,0.068427835024778,0.11638865319128655,clearance
+7,Main Body,search,same pose again,0.068427835024778,0.11638865319128655,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319129899,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319129721,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319129899,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319129899,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319129721,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319129721,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319129721,clearance
+7,Main Body,search,same pose again,-0.016623711378535688,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.03629133022343467,0.11638865319128477,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319126701,clearance
+7,Main Body,search,same pose again,0.003672680401479056,0.11638865319127234,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022343467,0.11638865319128477,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378535688,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.03629133022343467,0.11638865319128477,clearance
+7,Main Body,search,same pose again,0.014304123673838376,0.11638865319127056,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319126701,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319129721,clearance
+7,Main Body,search,same pose again,0.014304123673881008,0.11638865319130787,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319129721,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.11638865319130076,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.11638865319129899,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319129721,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.11638865319129899,clearance
+7,Main Body,search,same pose again,-0.016623711378535688,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.03629133022343467,0.11638865319128477,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319126701,clearance
+7,Main Body,search,same pose again,0.003672680401479056,0.11638865319127234,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502482774,0.11638865319130076,clearance
+7,Main Body,search,same pose again,0.068427835024778,0.11638865319128655,clearance
+7,Main Body,search,same pose again,0.068427835024778,0.11638865319128655,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.3338499934266643,clearance
+7,Main Body,search,posed,0.03629133022344888,0.3338499934266608,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.3338499934266643,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.3338499934266643,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3338499934266608,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3338499934266608,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3338499934266608,clearance
+7,Main Body,search,posed,-0.016623711378507267,0.333849993426643,clearance
+7,Main Body,search,posed,0.03629133022343467,0.3338499934266359,clearance
+7,Main Body,search,posed,-0.005992268060801109,0.3338499934266359,clearance
+7,Main Body,search,posed,0.0036726804014577397,0.3338499934266519,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022343467,0.3338499934266359,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378507267,0.333849993426643,clearance
+7,Main Body,search,same pose again,0.03629133022343467,0.3338499934266359,clearance
+7,Main Body,search,posed,0.014304123673859692,0.33384999342665544,clearance
+7,Main Body,search,same pose again,-0.005992268060801109,0.3338499934266359,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.0059922680607726875,0.3338499934266679,clearance
+7,Main Body,search,posed,0.014304123673881008,0.333849993426675,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.3338499934266679,clearance
+7,Main Body,search,posed,0.06842783502482064,0.3338499934266679,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.3338499934266643,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.3338499934266679,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.3338499934266643,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.333849993426643,clearance
+7,Main Body,search,same pose again,0.03629133022343467,0.3338499934266359,clearance
+7,Main Body,search,same pose again,-0.005992268060801109,0.3338499934266359,clearance
+7,Main Body,search,same pose again,0.0036726804014577397,0.3338499934266519,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502482064,0.3338499934266679,clearance
+7,Main Body,search,posed,0.06842783502480643,0.33384999342664656,clearance
+7,Main Body,search,same pose again,0.06842783502480643,0.33384999342664656,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.33389106626606235,clearance
+7,Main Body,search,same pose again,0.0362913302234773,0.1163886531912901,clearance
+7,Main Body,search,same pose again,0.0362913302234773,0.1163886531912901,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.33384999342665367,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.1163886531912901,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.6376932989491166,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3042525772912441,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3042525772912512,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.9474807799211611,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.33389106626607656,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.9474807799211895,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.7237113402025628,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.1163886531912901,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.33384999342665367,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.6376932989491308,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.7237113402025628,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.33389106626606235,clearance
+7,Main Body,search,same pose again,0.0362913302234773,0.1163886531912901,clearance
+7,Main Body,search,same pose again,0.0362913302234773,0.1163886531912901,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.33384999342665367,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.1163886531912901,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.6376932989491166,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3042525772912441,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3042525772912512,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.9474807799211611,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.33389106626607656,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.9474807799211895,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.7237113402025628,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.1163886531912901,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.33384999342665367,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.6376932989491308,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.7237113402025628,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.33389106626606235,clearance
+7,Main Body,search,same pose again,0.0362913302234773,0.1163886531912901,clearance
+7,Main Body,search,same pose again,0.0362913302234773,0.1163886531912901,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.33384999342665367,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.1163886531912901,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.6376932989491166,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3042525772912441,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3042525772912512,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.9474807799211611,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.33389106626607656,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.9474807799211895,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.7237113402025628,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.1163886531912901,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.33384999342665367,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.6376932989491308,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.051030927859883946,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.7237113402025628,clearance
+7,Main Body,search,posed,-0.016623711378478845,0.33389106626604015,clearance
+7,Main Body,search,posed,-0.016623711378478845,0.11638865319126523,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.11638865319126523,clearance
+7,Main Body,search,posed,-0.01662371137848595,0.33384999342663235,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.11638865319126346,clearance
+7,Main Body,search,posed,-0.016623711378478845,0.051030927859830655,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859830655,clearance
+7,Main Body,search,posed,-0.016623711378478845,0.6376932989490935,clearance
+7,Main Body,search,posed,-0.016623711378478845,0.3042525772912228,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.3042525772912228,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859830655,clearance
+7,Main Body,search,posed,-0.016623711378478845,0.9474807799211424,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859830655,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.33389106626604637,clearance
+7,Main Body,search,posed,-0.016623711378507267,0.05103092785983154,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785983154,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.9474807799211478,clearance
+7,Main Body,search,posed,-0.016623711378478845,0.7237113402025317,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319126346,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.33384999342663413,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.6376932989490935,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785983154,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785983154,clearance
+7,Main Body,search,posed,-0.016623711378507267,0.7237113402025344,clearance
+7,Main Body,search,posed,0.03629133022346309,0.33389106626604104,clearance
+7,Main Body,search,posed,0.03629133022346309,0.11638865319126257,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319126257,clearance
+7,Main Body,search,posed,0.0362913302234702,0.33384999342663413,clearance
+7,Main Body,search,posed,0.03629133022344888,0.11638865319126346,clearance
+7,Main Body,search,posed,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,posed,0.03629133022346309,0.63769329894909,clearance
+7,Main Body,search,posed,0.0362913302234702,0.30425257729121924,clearance
+7,Main Body,search,posed,0.036291330223455986,0.3042525772912228,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,posed,0.03629133022346309,0.9474807799211478,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,posed,0.03629133022344888,0.3338910662660446,clearance
+7,Main Body,search,posed,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,posed,0.03629133022344888,0.9474807799211451,clearance
+7,Main Body,search,posed,0.03629133022346309,0.723711340202529,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319126346,clearance
+7,Main Body,search,posed,0.03629133022344888,0.33384999342663235,clearance
+7,Main Body,search,posed,0.03629133022344888,0.6376932989490953,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,posed,0.03629133022344888,0.723711340202529,clearance
+7,Main Body,search,posed,-0.005992268060758477,0.3338910662660437,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.11638865319126346,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.11638865319126346,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.33384999342663235,clearance
+7,Main Body,search,posed,-0.005992268060786898,0.7507731959183257,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.7507731959183257,clearance
+7,Main Body,search,posed,-0.005992268060786898,0.09935567011331337,clearance
+7,Main Body,search,posed,-0.005992268060779793,0.11638865319126346,clearance
+7,Main Body,search,posed,-0.005992268060758477,0.05103092785982977,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.05103092785982977,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.6376932989490935,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.30425257729121924,clearance
+7,Main Body,search,posed,-0.005992268060786898,0.3042525772912228,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.05103092785982977,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.9474807799211415,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.05103092785982977,clearance
+7,Main Body,search,posed,-0.005992268060779793,0.3338910662660446,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.7507731959183213,clearance
+7,Main Body,search,posed,-0.005992268060786898,0.05103092785982888,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.05103092785982888,clearance
+7,Main Body,search,posed,-0.005992268060779793,0.9474807799211478,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.7507731959183213,clearance
+7,Main Body,search,posed,-0.005992268060758477,0.09935567011331425,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.09935567011331425,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.09935567011331337,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.7237113402025308,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.11638865319126346,clearance
+7,Main Body,search,posed,-0.005992268060786898,0.33384999342663413,clearance
+7,Main Body,search,posed,-0.005992268060786898,0.6376932989490935,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.05103092785982888,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.05103092785982888,clearance
+7,Main Body,search,posed,-0.005992268060779793,0.7237113402025308,clearance
+7,Main Body,search,posed,0.003672680401514583,0.33389106626604104,clearance
+7,Main Body,search,posed,0.003672680401514583,0.11638865319126701,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.11638865319126701,clearance
+7,Main Body,search,posed,0.003672680401514583,0.33384999342663235,clearance
+7,Main Body,search,posed,0.003672680401493267,0.7507731959183213,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.7507731959183213,clearance
+7,Main Body,search,posed,0.003672680401493267,0.11638865319126346,clearance
+7,Main Body,search,posed,0.003672680401514583,0.05103092785982977,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785982977,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.6376932989490971,clearance
+7,Main Body,search,posed,0.003672680401514583,0.3042525772912228,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.3042525772912228,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785982977,clearance
+7,Main Body,search,posed,0.003672680401514583,0.9474807799211424,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785982977,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.3338910662660446,clearance
+7,Main Body,search,posed,0.003672680401514583,0.7507731959183239,clearance
+7,Main Body,search,posed,0.003672680401493267,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.05103092785983243,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.9474807799211451,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.7507731959183239,clearance
+7,Main Body,search,posed,0.003672680401514583,0.0993556701133107,clearance
+7,Main Body,search,posed,0.003672680401493267,0.0993556701133107,clearance
+7,Main Body,search,posed,0.003672680401514583,0.7237113402025326,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.11638865319126346,clearance
+7,Main Body,search,posed,0.003672680401493267,0.33384999342663413,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.6376932989490953,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.05103092785983243,clearance
+7,Main Body,search,posed,0.003672680401493267,0.7237113402025352,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060779793,0.7507731959183381,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.7507731959183346,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,0.014304123673881008,0.7507731959183381,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.7507731959183381,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.0059922680607726875,0.7507731959183239,clearance
+7,Main Body,search,posed,0.014304123673888114,0.7507731959183346,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.7507731959183239,clearance
+7,Main Body,search,posed,0.06842783502484195,0.7507731959183328,clearance
+7,Main Body,search,posed,0.003672680401514583,0.7507731959183239,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.7507731959183239,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.7507731959183239,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.7507731959183381,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.7507731959183346,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502484195,0.7507731959183328,clearance
+7,Main Body,search,posed,0.06842783502483485,0.7507731959183275,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.7507731959183275,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.7507731959183381,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.7507731959183346,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.014304123673881008,0.7507731959183381,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.7507731959183381,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.0059922680607726875,0.7507731959183239,clearance
+7,Main Body,search,same pose again,0.014304123673888114,0.7507731959183346,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.7507731959183239,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.7507731959183328,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.7507731959183239,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.7507731959183239,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.7507731959183239,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.7507731959183381,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.7507731959183346,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502484195,0.7507731959183328,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.7507731959183275,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.7507731959183275,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.09935567011331514,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,0.014304123673888114,0.0993556701133187,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060758477,0.09935567011331692,clearance
+7,Main Body,search,posed,0.014304123673888114,0.09935567011332047,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.09935567011331692,clearance
+7,Main Body,search,posed,0.06842783502484195,0.09935567011331337,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.09935567011331514,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502484195,0.09935567011331337,clearance
+7,Main Body,search,posed,0.06842783502483485,0.09935567011332047,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.09935567011332047,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.33389106626604104,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319126257,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319126257,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.33384999342663413,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319126346,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.63769329894909,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.30425257729121924,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.3042525772912228,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.9474807799211478,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3338910662660446,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.9474807799211451,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.723711340202529,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319126346,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.33384999342663235,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.6376932989490953,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.723711340202529,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378478845,0.33389106626604015,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.11638865319126523,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.11638865319126523,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.33384999342663235,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319126346,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859830655,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859830655,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.6376932989490935,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.3042525772912228,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.3042525772912228,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859830655,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.9474807799211424,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859830655,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.33389106626604637,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785983154,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785983154,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.9474807799211478,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.7237113402025317,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319126346,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.33384999342663413,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.6376932989490935,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785983154,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785983154,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.7237113402025344,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.33389106626604104,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319126257,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319126257,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.33384999342663413,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319126346,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.63769329894909,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.30425257729121924,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.3042525772912228,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.9474807799211478,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3338910662660446,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.9474807799211451,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.723711340202529,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319126346,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.33384999342663235,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.6376932989490953,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.723711340202529,clearance
+7,Main Body,search,posed,0.01430412367389522,0.33389106626604104,clearance
+7,Main Body,search,posed,0.01430412367389522,0.11638865319126346,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.11638865319126346,clearance
+7,Main Body,search,posed,0.01430412367389522,0.33384999342663413,clearance
+7,Main Body,search,posed,0.014304123673866798,0.7507731959183266,clearance
+7,Main Body,search,same pose again,0.014304123673866798,0.7507731959183266,clearance
+7,Main Body,search,posed,0.014304123673873903,0.09935567011331337,clearance
+7,Main Body,search,posed,0.014304123673881008,0.11638865319126523,clearance
+7,Main Body,search,posed,0.01430412367389522,0.05103092785982977,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.05103092785982977,clearance
+7,Main Body,search,posed,0.01430412367389522,0.6376932989490918,clearance
+7,Main Body,search,posed,0.01430412367389522,0.30425257729121924,clearance
+7,Main Body,search,posed,0.014304123673881008,0.3042525772912228,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.05103092785982977,clearance
+7,Main Body,search,posed,0.01430412367389522,0.9474807799211407,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.05103092785982977,clearance
+7,Main Body,search,posed,0.014304123673881008,0.33389106626604637,clearance
+7,Main Body,search,posed,0.01430412367389522,0.750773195918323,clearance
+7,Main Body,search,posed,0.014304123673881008,0.051030927859830655,clearance
+7,Main Body,search,same pose again,0.014304123673881008,0.051030927859830655,clearance
+7,Main Body,search,posed,0.014304123673873903,0.9474807799211478,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.750773195918323,clearance
+7,Main Body,search,posed,0.01430412367389522,0.09935567011331248,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.09935567011331248,clearance
+7,Main Body,search,same pose again,0.014304123673873903,0.09935567011331337,clearance
+7,Main Body,search,posed,0.014304123673888114,0.7237113402025317,clearance
+7,Main Body,search,same pose again,0.014304123673881008,0.11638865319126523,clearance
+7,Main Body,search,posed,0.014304123673881008,0.33384999342663235,clearance
+7,Main Body,search,posed,0.014304123673873903,0.6376932989490953,clearance
+7,Main Body,search,same pose again,0.014304123673881008,0.051030927859830655,clearance
+7,Main Body,search,same pose again,0.014304123673881008,0.051030927859830655,clearance
+7,Main Body,search,posed,0.014304123673881008,0.7237113402025299,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.3338910662660437,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.11638865319126346,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.11638865319126346,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.33384999342663235,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.7507731959183257,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.7507731959183257,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.11638865319126346,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.05103092785982977,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.05103092785982977,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.6376932989490935,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.30425257729121924,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.3042525772912228,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.05103092785982977,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.9474807799211415,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.05103092785982977,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.3338910662660446,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.7507731959183213,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.05103092785982888,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.05103092785982888,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.9474807799211478,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.7507731959183213,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.09935567011331425,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.09935567011331337,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.7237113402025308,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.11638865319126346,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.33384999342663413,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.6376932989490935,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.05103092785982888,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.05103092785982888,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.7237113402025308,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060758477,0.33389106626606946,clearance
+7,Main Body,search,posed,-0.005992268060758477,0.11638865319130431,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.11638865319130431,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.33384999342665367,clearance
+7,Main Body,search,posed,-0.0059922680607726875,0.750773195918363,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.750773195918363,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.09935567011334534,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.11638865319130431,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.05103092785983421,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.05103092785983421,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.6376932989491308,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.3042525772912512,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.3042525772912512,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.05103092785983421,clearance
+7,Main Body,search,posed,-0.005992268060786898,0.9474807799211611,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.05103092785983421,clearance
+7,Main Body,search,posed,-0.0059922680607726875,0.33389106626608367,clearance
+7,Main Body,search,posed,-0.005992268060758477,0.7507731959183488,clearance
+7,Main Body,search,posed,-0.005992268060794004,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.051030927859855524,clearance
+7,Main Body,search,posed,-0.005992268060779793,0.9474807799211895,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.7507731959183488,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.09935567011333113,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.09935567011333113,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.09935567011334534,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.7237113402025486,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.11638865319130431,clearance
+7,Main Body,search,posed,-0.005992268060779793,0.3338499934266608,clearance
+7,Main Body,search,posed,-0.005992268060786898,0.6376932989491166,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.051030927859855524,clearance
+7,Main Body,search,posed,-0.005992268060758477,0.723711340202577,clearance
+7,Main Body,search,posed,0.014304123673888114,0.33389106626606235,clearance
+7,Main Body,search,posed,0.014304123673888114,0.11638865319126168,clearance
+7,Main Body,search,same pose again,0.014304123673888114,0.11638865319126168,clearance
+7,Main Body,search,posed,0.01430412367389522,0.33384999342665367,clearance
+7,Main Body,search,posed,0.01430412367389522,0.7507731959183417,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.7507731959183417,clearance
+7,Main Body,search,posed,0.014304123673888114,0.09935567011333823,clearance
+7,Main Body,search,posed,0.014304123673888114,0.11638865319129721,clearance
+7,Main Body,search,posed,0.014304123673888114,0.051030927859869735,clearance
+7,Main Body,search,same pose again,0.014304123673888114,0.051030927859869735,clearance
+7,Main Body,search,posed,0.014304123673881008,0.6376932989491095,clearance
+7,Main Body,search,posed,0.014304123673888114,0.3042525772912441,clearance
+7,Main Body,search,posed,0.014304123673888114,0.3042525772912512,clearance
+7,Main Body,search,same pose again,0.014304123673888114,0.051030927859869735,clearance
+7,Main Body,search,posed,0.014304123673888114,0.9474807799211753,clearance
+7,Main Body,search,same pose again,0.014304123673888114,0.051030927859869735,clearance
+7,Main Body,search,posed,0.014304123673888114,0.33389106626607656,clearance
+7,Main Body,search,posed,0.014304123673873903,0.7507731959183488,clearance
+7,Main Body,search,posed,0.01430412367389522,0.051030927859855524,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.051030927859855524,clearance
+7,Main Body,search,posed,0.014304123673873903,0.9474807799211895,clearance
+7,Main Body,search,same pose again,0.014304123673873903,0.7507731959183488,clearance
+7,Main Body,search,posed,0.014304123673902325,0.09935567011331692,clearance
+7,Main Body,search,same pose again,0.014304123673902325,0.09935567011331692,clearance
+7,Main Body,search,same pose again,0.014304123673888114,0.09935567011333823,clearance
+7,Main Body,search,posed,0.014304123673902325,0.7237113402025486,clearance
+7,Main Body,search,same pose again,0.014304123673888114,0.11638865319129721,clearance
+7,Main Body,search,posed,0.014304123673881008,0.3338499934266608,clearance
+7,Main Body,search,posed,0.01430412367389522,0.6376932989491166,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.051030927859855524,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.051030927859855524,clearance
+7,Main Body,search,posed,0.014304123673888114,0.7237113402025486,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.33389106626606946,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.11638865319130431,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.11638865319130431,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.33384999342665367,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.750773195918363,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.750773195918363,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.09935567011334534,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.11638865319130431,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.05103092785983421,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.05103092785983421,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.6376932989491308,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.3042525772912512,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.3042525772912512,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.05103092785983421,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.9474807799211611,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.05103092785983421,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.33389106626608367,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.7507731959183488,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.9474807799211895,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.7507731959183488,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.09935567011333113,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.09935567011333113,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.09935567011334534,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.7237113402025486,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.11638865319130431,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.3338499934266608,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.6376932989491166,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.723711340202577,clearance
+7,Main Body,search,posed,0.06842783502483485,0.33389106626608367,clearance
+7,Main Body,search,posed,0.06842783502484906,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.11638865319127589,clearance
+7,Main Body,search,posed,0.06842783502484906,0.33384999342663946,clearance
+7,Main Body,search,posed,0.06842783502484195,0.750773195918363,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.750773195918363,clearance
+7,Main Body,search,posed,0.06842783502484906,0.09935567011335245,clearance
+7,Main Body,search,posed,0.06842783502483485,0.11638865319131142,clearance
+7,Main Body,search,posed,0.05103092785982,0.06842783502486327,clearance
+7,Main Body,search,same pose again,0.05103092785982,0.06842783502486327,clearance
+7,Main Body,search,posed,0.06842783502484195,0.6376932989491095,clearance
+7,Main Body,search,posed,0.06842783502484195,0.3042525772912512,clearance
+7,Main Body,search,posed,0.06842783502484906,0.3042525772912583,clearance
+7,Main Body,search,same pose again,0.05103092785982,0.06842783502486327,clearance
+7,Main Body,search,posed,0.06842783502483485,0.9474807799211469,clearance
+7,Main Body,search,same pose again,0.05103092785982,0.06842783502486327,clearance
+7,Main Body,search,posed,0.06842783502481353,0.33389106626607656,clearance
+7,Main Body,search,posed,0.06842783502483485,0.7507731959183204,clearance
+7,Main Body,search,posed,0.051030927859777364,0.06842783502484906,clearance
+7,Main Body,search,same pose again,0.051030927859777364,0.06842783502484906,clearance
+7,Main Body,search,posed,0.06842783502479932,0.9474807799211611,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.7507731959183204,clearance
+7,Main Body,search,posed,0.06842783502484195,0.09935567011333823,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.09935567011333823,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.09935567011335245,clearance
+7,Main Body,search,posed,0.06842783502484195,0.7237113402025557,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.11638865319131142,clearance
+7,Main Body,search,posed,0.06842783502483485,0.3338499934266679,clearance
+7,Main Body,search,posed,0.06842783502482774,0.6376932989491237,clearance
+7,Main Body,search,same pose again,0.051030927859777364,0.06842783502484906,clearance
+7,Main Body,search,same pose again,0.051030927859777364,0.06842783502484906,clearance
+7,Main Body,search,posed,0.06842783502480643,0.7237113402025415,clearance
+7,Main Body,search,posed,-0.01662371137848595,0.11638865319127589,clearance
+7,Main Body,search,posed,0.03629133022346309,0.11638865319127234,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.11638865319127589,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127234,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127234,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127234,clearance
+7,Main Body,search,posed,-0.016623711378493056,0.11638865319127945,clearance
+7,Main Body,search,posed,0.03629133022346309,0.11638865319127056,clearance
+7,Main Body,search,posed,-0.005992268060786898,0.11638865319128655,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.116388653191283,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127056,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378493056,0.11638865319127945,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127056,clearance
+7,Main Body,search,posed,0.014304123673866798,0.116388653191283,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319128655,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.0059922680607726875,0.11638865319127589,clearance
+7,Main Body,search,posed,0.01430412367389522,0.11638865319126879,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.11638865319127589,clearance
+7,Main Body,search,posed,0.06842783502484906,0.11638865319126523,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.11638865319127234,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.11638865319127234,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.11638865319127945,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127056,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319128655,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.116388653191283,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502484906,0.11638865319126523,clearance
+7,Main Body,search,posed,0.06842783502482774,0.11638865319127412,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.11638865319127412,clearance
+7,Main Body,search,posed,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,posed,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,posed,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,posed,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,posed,-0.005992268060794004,0.05103092785985197,clearance
+7,Main Body,search,posed,0.003672680401464845,0.05103092785983421,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,posed,0.014304123673845481,0.05103092785985908,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.05103092785985197,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060786898,0.051030927859855524,clearance
+7,Main Body,search,posed,0.014304123673881008,0.05103092785987151,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.051030927859855524,clearance
+7,Main Body,search,posed,0.05103092785979335,0.06842783502485617,clearance
+7,Main Body,search,posed,0.0036726804014861614,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.051030927859855524,clearance
+7,Main Body,search,same pose again,0.0036726804014861614,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.05103092785985197,clearance
+7,Main Body,search,same pose again,0.003672680401464845,0.05103092785983421,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.05103092785979335,0.06842783502485617,clearance
+7,Main Body,search,posed,0.05103092785981289,0.06842783502487748,clearance
+7,Main Body,search,same pose again,0.05103092785981289,0.06842783502487748,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.05103092785985197,clearance
+7,Main Body,search,same pose again,0.003672680401464845,0.05103092785983421,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,same pose again,0.014304123673845481,0.05103092785985908,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.05103092785985197,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.005992268060786898,0.051030927859855524,clearance
+7,Main Body,search,same pose again,0.014304123673881008,0.05103092785987151,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.051030927859855524,clearance
+7,Main Body,search,same pose again,0.05103092785979335,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.0036726804014861614,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.051030927859855524,clearance
+7,Main Body,search,same pose again,0.0036726804014861614,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.05103092785985197,clearance
+7,Main Body,search,same pose again,0.003672680401464845,0.05103092785983421,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.05103092785979335,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.05103092785981289,0.06842783502487748,clearance
+7,Main Body,search,same pose again,0.05103092785981289,0.06842783502487748,clearance
+7,Main Body,search,posed,-0.016623711378493056,0.6376932989491397,clearance
+7,Main Body,search,posed,0.03629133022346309,0.6376932989491308,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.6376932989491397,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.6376932989491397,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.6376932989491308,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.6376932989491308,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.6376932989491308,clearance
+7,Main Body,search,posed,-0.016623711378535688,0.6376932989490953,clearance
+7,Main Body,search,posed,0.036291330223427565,0.6376932989491024,clearance
+7,Main Body,search,posed,-0.0059922680608224255,0.6376932989491095,clearance
+7,Main Body,search,posed,0.0036726804014577397,0.6376932989491095,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.036291330223427565,0.6376932989491024,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378535688,0.6376932989490953,clearance
+7,Main Body,search,same pose again,0.036291330223427565,0.6376932989491024,clearance
+7,Main Body,search,posed,0.014304123673852587,0.6376932989491042,clearance
+7,Main Body,search,same pose again,-0.0059922680608224255,0.6376932989491095,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060794004,0.637693298949106,clearance
+7,Main Body,search,posed,0.014304123673852587,0.6376932989490989,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.637693298949106,clearance
+7,Main Body,search,posed,0.06842783502482064,0.6376932989491273,clearance
+7,Main Body,search,posed,0.003672680401493267,0.6376932989491362,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.637693298949106,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.6376932989491362,clearance
+7,Main Body,search,same pose again,-0.016623711378535688,0.6376932989490953,clearance
+7,Main Body,search,same pose again,0.036291330223427565,0.6376932989491024,clearance
+7,Main Body,search,same pose again,-0.0059922680608224255,0.6376932989491095,clearance
+7,Main Body,search,same pose again,0.0036726804014577397,0.6376932989491095,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502482064,0.6376932989491273,clearance
+7,Main Body,search,posed,0.06842783502479222,0.6376932989490971,clearance
+7,Main Body,search,same pose again,0.06842783502479222,0.6376932989490971,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.33389106626606235,clearance
+7,Main Body,search,posed,0.003672680401514583,0.11638865319130431,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.11638865319130431,clearance
+7,Main Body,search,posed,0.003672680401514583,0.3338499934266608,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.7507731959183417,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.7507731959183417,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.11638865319129721,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984842,clearance
+7,Main Body,search,posed,0.003672680401514583,0.6376932989491095,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.3042525772912441,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.3042525772912441,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984842,clearance
+7,Main Body,search,posed,0.0036726804015216885,0.9474807799211753,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984842,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.33389106626606946,clearance
+7,Main Body,search,posed,0.003672680401514583,0.7507731959183488,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.05103092785984131,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.05103092785984131,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.9474807799211966,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.7507731959183488,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.09935567011334534,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.09935567011333823,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.7237113402025699,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.11638865319129721,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.3338499934266679,clearance
+7,Main Body,search,posed,0.003672680401514583,0.6376932989491166,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.05103092785984131,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.05103092785984131,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.7237113402025628,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.33389106626606946,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.11638865319130431,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.11638865319130431,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.33384999342665367,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.750773195918363,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.750773195918363,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.11638865319130431,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.05103092785983421,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.05103092785983421,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.6376932989491308,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.3042525772912512,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.3042525772912512,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.05103092785983421,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.9474807799211611,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.05103092785983421,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.33389106626608367,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.7507731959183488,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.9474807799211895,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.7507731959183488,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.09935567011333113,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.09935567011334534,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.7237113402025486,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.11638865319130431,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.3338499934266608,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.6376932989491166,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.051030927859855524,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.723711340202577,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.33389106626606235,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.11638865319130431,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.11638865319130431,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.3338499934266608,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.7507731959183417,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.7507731959183417,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.11638865319129721,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.6376932989491095,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.3042525772912441,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.3042525772912441,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.0036726804015216885,0.9474807799211753,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.33389106626606946,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.7507731959183488,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.05103092785984131,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.05103092785984131,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.9474807799211966,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.7507731959183488,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.09935567011334534,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.09935567011333823,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.7237113402025699,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.11638865319129721,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.3338499934266679,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.6376932989491166,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.05103092785984131,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.05103092785984131,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.7237113402025628,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.30425257729125477,clearance
+7,Main Body,search,posed,0.03629133022346309,0.30425257729127075,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.30425257729125477,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.30425257729125477,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.30425257729127075,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.30425257729127075,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.30425257729127075,clearance
+7,Main Body,search,posed,-0.016623711378521477,0.304252577291237,clearance
+7,Main Body,search,posed,0.036291330223427565,0.304252577291237,clearance
+7,Main Body,search,posed,-0.005992268060801109,0.3042525772912512,clearance
+7,Main Body,search,posed,0.003672680401479056,0.30425257729124766,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.036291330223427565,0.304252577291237,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378521477,0.304252577291237,clearance
+7,Main Body,search,same pose again,0.036291330223427565,0.304252577291237,clearance
+7,Main Body,search,posed,0.014304123673852587,0.30425257729124056,clearance
+7,Main Body,search,same pose again,-0.005992268060801109,0.3042525772912512,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.0059922680607726875,0.3042525772912654,clearance
+7,Main Body,search,posed,0.014304123673881008,0.3042525772912654,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.3042525772912654,clearance
+7,Main Body,search,posed,0.06842783502483485,0.30425257729125654,clearance
+7,Main Body,search,posed,0.003672680401493267,0.3042525772912441,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.3042525772912654,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.3042525772912441,clearance
+7,Main Body,search,same pose again,-0.016623711378521477,0.304252577291237,clearance
+7,Main Body,search,same pose again,0.036291330223427565,0.304252577291237,clearance
+7,Main Body,search,same pose again,-0.005992268060801109,0.3042525772912512,clearance
+7,Main Body,search,same pose again,0.003672680401479056,0.30425257729124766,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502483485,0.30425257729125654,clearance
+7,Main Body,search,posed,0.06842783502480643,0.304252577291237,clearance
+7,Main Body,search,same pose again,0.06842783502480643,0.304252577291237,clearance
+7,Main Body,search,posed,-0.01662371137848595,0.3042525772912441,clearance
+7,Main Body,search,posed,0.036291330223455986,0.3042525772912281,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.3042525772912441,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.3042525772912441,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.3042525772912281,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.3042525772912281,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.3042525772912281,clearance
+7,Main Body,search,posed,-0.01662371137848595,0.30425257729123345,clearance
+7,Main Body,search,posed,0.03629133022346309,0.30425257729124056,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.30425257729123345,clearance
+7,Main Body,search,posed,0.003672680401493267,0.3042525772912299,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022346309,0.30425257729124056,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.01662371137848595,0.30425257729123345,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.30425257729124056,clearance
+7,Main Body,search,posed,0.014304123673888114,0.3042525772912299,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.30425257729123345,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.0059922680607726875,0.30425257729124233,clearance
+7,Main Body,search,posed,0.01430412367389522,0.3042525772912299,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.30425257729124233,clearance
+7,Main Body,search,posed,0.06842783502484195,0.30425257729124233,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.30425257729122634,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.30425257729124233,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.30425257729122634,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.30425257729123345,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.30425257729124056,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.30425257729123345,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.3042525772912299,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502484195,0.30425257729124233,clearance
+7,Main Body,search,posed,0.06842783502484195,0.304252577291237,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.304252577291237,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.33389106626604015,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.11638865319126523,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.11638865319126523,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.33384999342663235,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319126346,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859830655,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859830655,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.6376932989490935,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.3042525772912228,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.3042525772912228,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859830655,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.9474807799211424,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.051030927859830655,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.33389106626604637,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785983154,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785983154,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.9474807799211478,clearance
+7,Main Body,search,same pose again,-0.016623711378478845,0.7237113402025317,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.11638865319126346,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.33384999342663413,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.6376932989490935,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785983154,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785983154,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.7237113402025344,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.33389106626604104,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319126257,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319126257,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.33384999342663413,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319126346,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.63769329894909,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.30425257729121924,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.3042525772912228,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.9474807799211478,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3338910662660446,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.9474807799211451,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.723711340202529,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.11638865319126346,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.33384999342663235,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.6376932989490953,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.723711340202529,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.3338910662660437,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.11638865319126346,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.11638865319126346,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.33384999342663235,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.7507731959183257,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.7507731959183257,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.09935567011331337,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.11638865319126346,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.05103092785982977,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.05103092785982977,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.6376932989490935,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.30425257729121924,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.3042525772912228,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.05103092785982977,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.9474807799211415,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.05103092785982977,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.3338910662660446,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.7507731959183213,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.05103092785982888,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.05103092785982888,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.9474807799211478,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.7507731959183213,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.09935567011331425,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.09935567011331425,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.09935567011331337,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.7237113402025308,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.11638865319126346,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.33384999342663413,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.6376932989490935,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.05103092785982888,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.05103092785982888,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.7237113402025308,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.33389106626604104,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.11638865319126701,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.11638865319126701,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.33384999342663235,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.7507731959183213,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.7507731959183213,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.11638865319126346,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785982977,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785982977,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.6376932989490971,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.3042525772912228,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.3042525772912228,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785982977,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.9474807799211424,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785982977,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.3338910662660446,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.7507731959183239,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.9474807799211451,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.7507731959183239,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.0993556701133107,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.0993556701133107,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.7237113402025326,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.11638865319126346,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.33384999342663413,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.6376932989490953,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.05103092785983243,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.7237113402025352,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.05103092785985197,clearance
+7,Main Body,search,same pose again,0.003672680401464845,0.05103092785983421,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,same pose again,0.014304123673845481,0.05103092785985908,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.05103092785985197,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.005992268060786898,0.051030927859855524,clearance
+7,Main Body,search,same pose again,0.014304123673881008,0.05103092785987151,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.051030927859855524,clearance
+7,Main Body,search,same pose again,0.05103092785979335,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.0036726804014861614,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.051030927859855524,clearance
+7,Main Body,search,same pose again,0.0036726804014861614,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.05103092785985197,clearance
+7,Main Body,search,same pose again,0.003672680401464845,0.05103092785983421,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.05103092785979335,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.05103092785981289,0.06842783502487748,clearance
+7,Main Body,search,same pose again,0.05103092785981289,0.06842783502487748,clearance
+7,Main Body,search,posed,-0.016623711378514372,0.9474807799211327,clearance
+7,Main Body,search,posed,0.03629133022343467,0.9474807799211469,clearance
+7,Main Body,search,same pose again,-0.016623711378514372,0.9474807799211327,clearance
+7,Main Body,search,same pose again,-0.016623711378514372,0.9474807799211327,clearance
+7,Main Body,search,same pose again,0.03629133022343467,0.9474807799211469,clearance
+7,Main Body,search,same pose again,0.03629133022343467,0.9474807799211469,clearance
+7,Main Body,search,same pose again,0.03629133022343467,0.9474807799211469,clearance
+7,Main Body,search,posed,-0.016623711378521477,0.9474807799211433,clearance
+7,Main Body,search,posed,0.036291330223441776,0.9474807799211256,clearance
+7,Main Body,search,posed,-0.005992268060794004,0.9474807799211504,clearance
+7,Main Body,search,posed,0.0036726804014506342,0.947480779921154,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.036291330223441776,0.9474807799211256,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378521477,0.9474807799211433,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.9474807799211256,clearance
+7,Main Body,search,posed,0.014304123673873903,0.9474807799211327,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.9474807799211504,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.0059922680607726875,0.9474807799211202,clearance
+7,Main Body,search,posed,0.014304123673881008,0.9474807799211291,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.9474807799211202,clearance
+7,Main Body,search,posed,0.06842783502482774,0.9474807799211256,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.947480779921122,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.9474807799211202,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.947480779921122,clearance
+7,Main Body,search,same pose again,-0.016623711378521477,0.9474807799211433,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.9474807799211256,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.9474807799211504,clearance
+7,Main Body,search,same pose again,0.0036726804014506342,0.947480779921154,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502482774,0.9474807799211256,clearance
+7,Main Body,search,posed,0.068427835024778,0.9474807799211646,clearance
+7,Main Body,search,same pose again,0.068427835024778,0.9474807799211646,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,0.036291330223441776,0.05103092785986085,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.05103092785985197,clearance
+7,Main Body,search,same pose again,0.003672680401464845,0.05103092785983421,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,same pose again,0.014304123673845481,0.05103092785985908,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.05103092785985197,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.005992268060786898,0.051030927859855524,clearance
+7,Main Body,search,same pose again,0.014304123673881008,0.05103092785987151,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.051030927859855524,clearance
+7,Main Body,search,same pose again,0.05103092785979335,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.0036726804014861614,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.051030927859855524,clearance
+7,Main Body,search,same pose again,0.0036726804014861614,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.05103092785986618,clearance
+7,Main Body,search,same pose again,0.03629133022342046,0.05103092785984131,clearance
+7,Main Body,search,same pose again,-0.005992268060794004,0.05103092785985197,clearance
+7,Main Body,search,same pose again,0.003672680401464845,0.05103092785983421,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.05103092785979335,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.05103092785981289,0.06842783502487748,clearance
+7,Main Body,search,same pose again,0.05103092785981289,0.06842783502487748,clearance
+7,Main Body,search,posed,-0.01662371137848595,0.33389106626604637,clearance
+7,Main Body,search,posed,0.03629133022346309,0.3338910662660517,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.33389106626604637,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.33389106626604637,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.3338910662660517,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.3338910662660517,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.3338910662660517,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.33389106626605347,clearance
+7,Main Body,search,posed,0.03629133022344888,0.3338910662660606,clearance
+7,Main Body,search,posed,-0.005992268060779793,0.3338910662660606,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.333891066266057,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022344888,0.3338910662660606,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.01662371137850016,0.33389106626605347,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3338910662660606,clearance
+7,Main Body,search,posed,0.014304123673881008,0.33389106626606413,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.3338910662660606,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060758477,0.33389106626606235,clearance
+7,Main Body,search,posed,0.014304123673888114,0.33389106626606946,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.33389106626606235,clearance
+7,Main Body,search,posed,0.06842783502484195,0.333891066266073,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.333891066266057,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.33389106626606235,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.333891066266057,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.33389106626605347,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.3338910662660606,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.3338910662660606,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.333891066266057,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502484195,0.333891066266073,clearance
+7,Main Body,search,posed,0.06842783502483485,0.3338910662660499,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.3338910662660499,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502483485,0.33389106626608367,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.33384999342663946,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.750773195918363,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.750773195918363,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.09935567011335245,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.11638865319131142,clearance
+7,Main Body,search,same pose again,0.05103092785982,0.06842783502486327,clearance
+7,Main Body,search,same pose again,0.05103092785982,0.06842783502486327,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.6376932989491095,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.3042525772912512,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.3042525772912583,clearance
+7,Main Body,search,same pose again,0.05103092785982,0.06842783502486327,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.9474807799211469,clearance
+7,Main Body,search,same pose again,0.05103092785982,0.06842783502486327,clearance
+7,Main Body,search,same pose again,0.06842783502481353,0.33389106626607656,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.7507731959183204,clearance
+7,Main Body,search,same pose again,0.051030927859777364,0.06842783502484906,clearance
+7,Main Body,search,same pose again,0.051030927859777364,0.06842783502484906,clearance
+7,Main Body,search,same pose again,0.06842783502479932,0.9474807799211611,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.7507731959183204,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.09935567011333823,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.09935567011333823,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.09935567011335245,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.7237113402025557,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.11638865319131142,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.3338499934266679,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.6376932989491237,clearance
+7,Main Body,search,same pose again,0.051030927859777364,0.06842783502484906,clearance
+7,Main Body,search,same pose again,0.051030927859777364,0.06842783502484906,clearance
+7,Main Body,search,same pose again,0.06842783502480643,0.7237113402025415,clearance
+7,Main Body,search,posed,-0.0059922680608224255,0.7507731959183346,clearance
+7,Main Body,search,posed,0.003672680401443529,0.7507731959183381,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,0.014304123673838376,0.7507731959183239,clearance
+7,Main Body,search,same pose again,-0.0059922680608224255,0.7507731959183346,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060786898,0.7507731959183399,clearance
+7,Main Body,search,posed,0.014304123673873903,0.7507731959183506,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.7507731959183399,clearance
+7,Main Body,search,posed,0.06842783502483485,0.7507731959183577,clearance
+7,Main Body,search,posed,0.003672680401514583,0.7507731959183523,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.7507731959183399,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.7507731959183523,clearance
+7,Main Body,search,same pose again,-0.0059922680608224255,0.7507731959183346,clearance
+7,Main Body,search,same pose again,0.003672680401443529,0.7507731959183381,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502483485,0.7507731959183577,clearance
+7,Main Body,search,posed,0.068427835024778,0.7507731959183399,clearance
+7,Main Body,search,same pose again,0.068427835024778,0.7507731959183399,clearance
+7,Main Body,search,posed,-0.016623711378493056,0.05103092785984664,clearance
+7,Main Body,search,posed,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.05103092785984664,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.05103092785984664,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,posed,-0.01662371137848595,0.05103092785983421,clearance
+7,Main Body,search,posed,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,posed,-0.0059922680607726875,0.05103092785984842,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.05103092785984131,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.01662371137848595,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,posed,0.014304123673888114,0.05103092785984131,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.05103092785984842,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.0059922680607726875,0.051030927859835984,clearance
+7,Main Body,search,posed,0.01430412367389522,0.05103092785984309,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.051030927859835984,clearance
+7,Main Body,search,posed,0.051030927859825326,0.06842783502484906,clearance
+7,Main Body,search,posed,0.003672680401514583,0.05103092785983954,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785983954,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984131,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.051030927859825326,0.06842783502484906,clearance
+7,Main Body,search,posed,0.051030927859830655,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.051030927859830655,0.06842783502485617,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.05103092785984664,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.05103092785984664,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.05103092785984664,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984131,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.01662371137848595,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.014304123673888114,0.05103092785984131,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.05103092785984842,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.0059922680607726875,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.05103092785984309,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.051030927859825326,0.06842783502484906,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785983954,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785983954,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984131,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.051030927859825326,0.06842783502484906,clearance
+7,Main Body,search,same pose again,0.051030927859830655,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.051030927859830655,0.06842783502485617,clearance
+7,Main Body,search,posed,-0.01662371137848595,0.9474807799211771,clearance
+7,Main Body,search,posed,0.03629133022346309,0.9474807799211664,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.9474807799211771,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.9474807799211771,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.9474807799211664,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.9474807799211664,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.9474807799211664,clearance
+7,Main Body,search,posed,-0.016623711378493056,0.9474807799211469,clearance
+7,Main Body,search,posed,0.03629133022344888,0.9474807799211504,clearance
+7,Main Body,search,posed,-0.005992268060786898,0.947480779921186,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.9474807799211611,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022344888,0.9474807799211504,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378493056,0.9474807799211469,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.9474807799211504,clearance
+7,Main Body,search,posed,0.014304123673888114,0.9474807799211611,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.947480779921186,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060765582,0.9474807799211469,clearance
+7,Main Body,search,posed,0.01430412367389522,0.9474807799211309,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.9474807799211469,clearance
+7,Main Body,search,posed,0.06842783502484906,0.9474807799211646,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.947480779921154,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.9474807799211469,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.947480779921154,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.9474807799211469,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.9474807799211504,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.947480779921186,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.9474807799211611,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502484906,0.9474807799211646,clearance
+7,Main Body,search,posed,0.06842783502482774,0.9474807799211575,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.9474807799211575,clearance
+7,Main Body,search,same pose again,-0.0059922680608224255,0.7507731959183346,clearance
+7,Main Body,search,same pose again,0.003672680401443529,0.7507731959183381,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.014304123673838376,0.7507731959183239,clearance
+7,Main Body,search,same pose again,-0.0059922680608224255,0.7507731959183346,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.005992268060786898,0.7507731959183399,clearance
+7,Main Body,search,same pose again,0.014304123673873903,0.7507731959183506,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.7507731959183399,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.7507731959183577,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.7507731959183523,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.7507731959183399,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.7507731959183523,clearance
+7,Main Body,search,same pose again,-0.0059922680608224255,0.7507731959183346,clearance
+7,Main Body,search,same pose again,0.003672680401443529,0.7507731959183381,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502483485,0.7507731959183577,clearance
+7,Main Body,search,same pose again,0.068427835024778,0.7507731959183399,clearance
+7,Main Body,search,same pose again,0.068427835024778,0.7507731959183399,clearance
+7,Main Body,search,posed,-0.005992268060808215,0.09935567011332047,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,0.014304123673845481,0.09935567011331514,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060779793,0.09935567011332758,clearance
+7,Main Body,search,posed,0.014304123673881008,0.09935567011335245,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.09935567011332758,clearance
+7,Main Body,search,posed,0.06842783502483485,0.099355670113356,clearance
+7,Main Body,search,same pose again,-0.005992268060808215,0.09935567011332047,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502483485,0.099355670113356,clearance
+7,Main Body,search,posed,0.06842783502480643,0.09935567011332225,clearance
+7,Main Body,search,same pose again,0.06842783502480643,0.09935567011332225,clearance
+7,Main Body,search,same pose again,-0.005992268060808215,0.09935567011332047,clearance
+7,Main Body,search,posed,0.0036726804014719505,0.09935567011331337,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.014304123673845481,0.09935567011331514,clearance
+7,Main Body,search,same pose again,-0.005992268060808215,0.09935567011332047,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.005992268060779793,0.09935567011332758,clearance
+7,Main Body,search,same pose again,0.014304123673881008,0.09935567011335245,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.09935567011332758,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.099355670113356,clearance
+7,Main Body,search,posed,0.003672680401514583,0.09935567011335422,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.09935567011332758,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.09935567011335422,clearance
+7,Main Body,search,same pose again,-0.005992268060808215,0.09935567011332047,clearance
+7,Main Body,search,same pose again,0.0036726804014719505,0.09935567011331337,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502483485,0.099355670113356,clearance
+7,Main Body,search,same pose again,0.06842783502480643,0.09935567011332225,clearance
+7,Main Body,search,same pose again,0.06842783502480643,0.09935567011332225,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.09935567011331514,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.09935567011332225,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.014304123673888114,0.0993556701133187,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.09935567011331514,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.005992268060758477,0.09935567011331692,clearance
+7,Main Body,search,same pose again,0.014304123673888114,0.09935567011332047,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.09935567011331692,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.09935567011331337,clearance
+7,Main Body,search,posed,0.003672680401514583,0.09935567011331337,clearance
+7,Main Body,search,same pose again,-0.005992268060758477,0.09935567011331692,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.09935567011331337,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.09935567011331514,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.09935567011332225,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502484195,0.09935567011331337,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.09935567011332047,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.09935567011332047,clearance
+7,Main Body,search,posed,-0.016623711378507267,0.7237113402025592,clearance
+7,Main Body,search,posed,0.03629133022344888,0.7237113402025646,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.7237113402025592,clearance
+7,Main Body,search,same pose again,-0.016623711378507267,0.7237113402025592,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.7237113402025646,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.7237113402025646,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.7237113402025646,clearance
+7,Main Body,search,posed,-0.016623711378521477,0.7237113402025379,clearance
+7,Main Body,search,posed,0.03629133022342046,0.7237113402025344,clearance
+7,Main Body,search,posed,-0.005992268060801109,0.7237113402025415,clearance
+7,Main Body,search,posed,0.0036726804014577397,0.7237113402025379,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022342046,0.7237113402025344,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378521477,0.7237113402025379,clearance
+7,Main Body,search,same pose again,0.03629133022342046,0.7237113402025344,clearance
+7,Main Body,search,posed,0.014304123673824165,0.7237113402025415,clearance
+7,Main Body,search,same pose again,-0.005992268060801109,0.7237113402025415,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060779793,0.7237113402025592,clearance
+7,Main Body,search,posed,0.014304123673873903,0.723711340202561,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.7237113402025592,clearance
+7,Main Body,search,posed,0.06842783502482064,0.7237113402025503,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.7237113402025734,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.7237113402025592,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.7237113402025734,clearance
+7,Main Body,search,same pose again,-0.016623711378521477,0.7237113402025379,clearance
+7,Main Body,search,same pose again,0.03629133022342046,0.7237113402025344,clearance
+7,Main Body,search,same pose again,-0.005992268060801109,0.7237113402025415,clearance
+7,Main Body,search,same pose again,0.0036726804014577397,0.7237113402025379,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502482064,0.7237113402025503,clearance
+7,Main Body,search,posed,0.06842783502480643,0.7237113402025379,clearance
+7,Main Body,search,same pose again,0.06842783502480643,0.7237113402025379,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127234,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.11638865319127589,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127234,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127234,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127234,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.11638865319127945,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127056,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319128655,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.116388653191283,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127056,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378493056,0.11638865319127945,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127056,clearance
+7,Main Body,search,same pose again,0.014304123673866798,0.116388653191283,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319128655,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.0059922680607726875,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.11638865319126879,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.11638865319126523,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.11638865319127234,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.11638865319127589,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.11638865319127234,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.11638865319127945,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.11638865319127056,clearance
+7,Main Body,search,same pose again,-0.005992268060786898,0.11638865319128655,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.116388653191283,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502484906,0.11638865319126523,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.11638865319127412,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.11638865319127412,clearance
+7,Main Body,search,posed,-0.016623711378493056,0.33384999342664656,clearance
+7,Main Body,search,posed,0.03629133022346309,0.3338499934266377,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.33384999342664656,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.33384999342664656,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.3338499934266377,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.3338499934266377,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.3338499934266377,clearance
+7,Main Body,search,posed,-0.016623711378493056,0.33384999342667143,clearance
+7,Main Body,search,posed,0.036291330223455986,0.333849993426643,clearance
+7,Main Body,search,posed,-0.005992268060779793,0.3338499934266572,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.3338499934266643,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.036291330223455986,0.333849993426643,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378493056,0.33384999342667143,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.333849993426643,clearance
+7,Main Body,search,posed,0.014304123673873903,0.33384999342665367,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.3338499934266572,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060765582,0.333849993426659,clearance
+7,Main Body,search,posed,0.01430412367389522,0.3338499934266377,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.333849993426659,clearance
+7,Main Body,search,posed,0.06842783502484195,0.3338499934266519,clearance
+7,Main Body,search,posed,0.003672680401514583,0.33384999342663946,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.333849993426659,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.33384999342663946,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.33384999342667143,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.333849993426643,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.3338499934266572,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.3338499934266643,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502484195,0.3338499934266519,clearance
+7,Main Body,search,posed,0.06842783502482774,0.333849993426643,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.333849993426643,clearance
+7,Main Body,search,posed,0.06842783502484195,0.3338910662660428,clearance
+7,Main Body,search,posed,0.06842783502484195,0.1163886531912599,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.1163886531912599,clearance
+7,Main Body,search,posed,0.06842783502484195,0.3338499934266306,clearance
+7,Main Body,search,posed,0.06842783502482774,0.7507731959183195,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.7507731959183195,clearance
+7,Main Body,search,posed,0.06842783502482774,0.09935567011330892,clearance
+7,Main Body,search,posed,0.06842783502482064,0.11638865319126701,clearance
+7,Main Body,search,posed,0.05103092785982266,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.05103092785982266,0.06842783502485617,clearance
+7,Main Body,search,posed,0.06842783502484195,0.6376932989490935,clearance
+7,Main Body,search,posed,0.06842783502484195,0.304252577291221,clearance
+7,Main Body,search,posed,0.06842783502482774,0.30425257729122457,clearance
+7,Main Body,search,same pose again,0.05103092785982266,0.06842783502485617,clearance
+7,Main Body,search,posed,0.06842783502484906,0.9474807799211469,clearance
+7,Main Body,search,same pose again,0.05103092785982266,0.06842783502485617,clearance
+7,Main Body,search,posed,0.06842783502482774,0.3338910662660428,clearance
+7,Main Body,search,posed,0.06842783502484906,0.7507731959183248,clearance
+7,Main Body,search,posed,0.05103092785982444,0.06842783502487748,clearance
+7,Main Body,search,same pose again,0.05103092785982444,0.06842783502487748,clearance
+7,Main Body,search,posed,0.06842783502482774,0.9474807799211469,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.7507731959183248,clearance
+7,Main Body,search,posed,0.06842783502484906,0.09935567011331425,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.09935567011331425,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.09935567011330892,clearance
+7,Main Body,search,posed,0.06842783502484906,0.7237113402025326,clearance
+7,Main Body,search,same pose again,0.06842783502482064,0.11638865319126701,clearance
+7,Main Body,search,posed,0.06842783502482064,0.33384999342663235,clearance
+7,Main Body,search,posed,0.06842783502482774,0.6376932989490953,clearance
+7,Main Body,search,same pose again,0.05103092785982444,0.06842783502487748,clearance
+7,Main Body,search,same pose again,0.05103092785982444,0.06842783502487748,clearance
+7,Main Body,search,posed,0.06842783502482064,0.7237113402025352,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.3338910662660428,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.1163886531912599,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.1163886531912599,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.3338499934266306,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.7507731959183195,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.7507731959183195,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.09935567011330892,clearance
+7,Main Body,search,same pose again,0.06842783502482064,0.11638865319126701,clearance
+7,Main Body,search,same pose again,0.05103092785982266,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.05103092785982266,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.6376932989490935,clearance
+7,Main Body,search,same pose again,0.06842783502484195,0.304252577291221,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.30425257729122457,clearance
+7,Main Body,search,same pose again,0.05103092785982266,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.9474807799211469,clearance
+7,Main Body,search,same pose again,0.05103092785982266,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.3338910662660428,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.7507731959183248,clearance
+7,Main Body,search,same pose again,0.05103092785982444,0.06842783502487748,clearance
+7,Main Body,search,same pose again,0.05103092785982444,0.06842783502487748,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.9474807799211469,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.7507731959183248,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.09935567011331425,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.09935567011331425,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.09935567011330892,clearance
+7,Main Body,search,same pose again,0.06842783502484906,0.7237113402025326,clearance
+7,Main Body,search,same pose again,0.06842783502482064,0.11638865319126701,clearance
+7,Main Body,search,same pose again,0.06842783502482064,0.33384999342663235,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.6376932989490953,clearance
+7,Main Body,search,same pose again,0.05103092785982444,0.06842783502487748,clearance
+7,Main Body,search,same pose again,0.05103092785982444,0.06842783502487748,clearance
+7,Main Body,search,same pose again,0.06842783502482064,0.7237113402025352,clearance
+7,Main Body,search,posed,-0.016623711378493056,0.6376932989490971,clearance
+7,Main Body,search,posed,0.0362913302234702,0.6376932989491095,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.6376932989490971,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.6376932989490971,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.6376932989491095,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.6376932989491095,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.6376932989491095,clearance
+7,Main Body,search,posed,-0.016623711378493056,0.6376932989490971,clearance
+7,Main Body,search,posed,0.03629133022344888,0.6376932989490971,clearance
+7,Main Body,search,posed,-0.005992268060765582,0.6376932989490989,clearance
+7,Main Body,search,posed,0.0036726804015074777,0.6376932989490989,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022344888,0.6376932989490971,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.016623711378493056,0.6376932989490971,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.6376932989490971,clearance
+7,Main Body,search,posed,0.014304123673888114,0.6376932989490953,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.6376932989490989,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060765582,0.6376932989491007,clearance
+7,Main Body,search,posed,0.01430412367389522,0.6376932989490989,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.6376932989491007,clearance
+7,Main Body,search,posed,0.06842783502484195,0.6376932989491166,clearance
+7,Main Body,search,posed,0.003672680401514583,0.6376932989490971,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.6376932989491007,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.6376932989490971,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.6376932989490971,clearance
+7,Main Body,search,same pose again,0.03629133022344888,0.6376932989490971,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.6376932989490989,clearance
+7,Main Body,search,same pose again,0.0036726804015074777,0.6376932989490989,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502484195,0.6376932989491166,clearance
+7,Main Body,search,posed,0.06842783502483485,0.6376932989491166,clearance
+7,Main Body,search,same pose again,0.06842783502483485,0.6376932989491166,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.05103092785984664,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.05103092785984664,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.05103092785984664,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984131,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.01662371137848595,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.014304123673888114,0.05103092785984131,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.05103092785984842,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.0059922680607726875,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.05103092785984309,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.051030927859825326,0.06842783502484906,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785983954,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785983954,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984131,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.051030927859825326,0.06842783502484906,clearance
+7,Main Body,search,same pose again,0.051030927859830655,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.051030927859830655,0.06842783502485617,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.05103092785984664,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.05103092785984664,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.05103092785984664,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.051030927859835984,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984131,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.01662371137848595,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.014304123673888114,0.05103092785984131,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.05103092785984842,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.0059922680607726875,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.01430412367389522,0.05103092785984309,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.051030927859825326,0.06842783502484906,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785983954,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.051030927859835984,clearance
+7,Main Body,search,same pose again,0.003672680401514583,0.05103092785983954,clearance
+7,Main Body,search,same pose again,-0.01662371137848595,0.05103092785983421,clearance
+7,Main Body,search,same pose again,0.03629133022346309,0.05103092785984842,clearance
+7,Main Body,search,same pose again,-0.0059922680607726875,0.05103092785984842,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.05103092785984131,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.051030927859825326,0.06842783502484906,clearance
+7,Main Body,search,same pose again,0.051030927859830655,0.06842783502485617,clearance
+7,Main Body,search,same pose again,0.051030927859830655,0.06842783502485617,clearance
+7,Main Body,search,posed,-0.016623711378493056,0.7237113402025432,clearance
+7,Main Body,search,posed,0.0362913302234702,0.7237113402025344,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.7237113402025432,clearance
+7,Main Body,search,same pose again,-0.016623711378493056,0.7237113402025432,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.7237113402025344,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.7237113402025344,clearance
+7,Main Body,search,same pose again,0.0362913302234702,0.7237113402025344,clearance
+7,Main Body,search,posed,-0.01662371137850016,0.723711340202545,clearance
+7,Main Body,search,posed,0.036291330223455986,0.7237113402025379,clearance
+7,Main Body,search,posed,-0.005992268060779793,0.7237113402025415,clearance
+7,Main Body,search,posed,0.003672680401493267,0.7237113402025308,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.036291330223455986,0.7237113402025379,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,-0.01662371137850016,0.723711340202545,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.7237113402025379,clearance
+7,Main Body,search,posed,0.014304123673888114,0.723711340202545,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.7237113402025415,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,posed,-0.005992268060765582,0.7237113402025344,clearance
+7,Main Body,search,posed,0.014304123673888114,0.7237113402025468,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.7237113402025344,clearance
+7,Main Body,search,posed,0.06842783502484906,0.7237113402025344,clearance
+7,Main Body,search,posed,0.0036726804015003722,0.723711340202561,clearance
+7,Main Body,search,same pose again,-0.005992268060765582,0.7237113402025344,clearance
+7,Main Body,search,same pose again,0.0036726804015003722,0.723711340202561,clearance
+7,Main Body,search,same pose again,-0.01662371137850016,0.723711340202545,clearance
+7,Main Body,search,same pose again,0.036291330223455986,0.7237113402025379,clearance
+7,Main Body,search,same pose again,-0.005992268060779793,0.7237113402025415,clearance
+7,Main Body,search,same pose again,0.003672680401493267,0.7237113402025308,clearance
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,gap out of range,,,
+7,Main Body,search,same pose again,0.06842783502484906,0.7237113402025344,clearance
+7,Main Body,search,posed,0.06842783502482774,0.723711340202545,clearance
+7,Main Body,search,same pose again,0.06842783502482774,0.723711340202545,clearance
+26,Pinion M1.8 10T,search,posed,0.1999999999999602,0.20000000000004547,clearance
+26,Pinion M1.8 10T,search,posed,0.19999999999997442,0.20000000000003126,clearance
+26,Pinion M1.8 10T,search,posed,0.19999999999996732,0.20000000000003304,clearance
+26,Pinion M1.8 10T,search,posed,0.19999999999995488,0.2000000000000446,clearance
+26,Pinion M1.8 10T,search,posed,0.19999999999999396,0.20000000000000284,clearance
+26,Pinion M1.8 10T,search,same pose again,0.19999999999999574,0.20000000000000995,clearance
+26,Pinion M1.8 10T,search,posed,0.19999999999999307,0.20000000000000995,clearance
+26,Pinion M1.8 10T,search,posed,0.19999999999997264,0.20000000000002682,clearance
+27,Pinion M1.8 10T,search,posed,0.19999999999998863,0.20000000000000284,clearance
+27,Pinion M1.8 10T,search,posed,0.19999999999999574,0.20000000000000995,clearance
+27,Pinion M1.8 10T,search,posed,0.19999999999999574,0.1999999999999993,clearance
+27,Pinion M1.8 10T,search,posed,0.19999999999998153,0.20000000000000995,clearance
+27,Pinion M1.8 10T,search,posed,0.19999999999997442,0.20000000000003126,clearance
+27,Pinion M1.8 10T,search,posed,0.19999999999997442,0.20000000000003837,clearance
+27,Pinion M1.8 10T,search,posed,0.1999999999999602,0.20000000000002416,clearance
+27,Pinion M1.8 10T,search,posed,0.1999999999999531,0.2000000000000366,clearance
+28,Pinion M1.8 10T,search,posed,0.19999999999999574,0.20000000000000995,clearance
+28,Pinion M1.8 10T,search,posed,0.19999999999999574,0.20000000000000284,clearance
+28,Pinion M1.8 10T,search,posed,0.1999999999999602,0.20000000000005258,clearance
+28,Pinion M1.8 10T,search,posed,0.19999999999996732,0.20000000000002416,clearance
+28,Pinion M1.8 10T,search,posed,0.19999999999998153,0.20000000000000995,clearance
+28,Pinion M1.8 10T,search,posed,0.19999999999996732,0.20000000000002416,clearance
+28,Pinion M1.8 10T,search,posed,0.19999999999996732,0.20000000000002416,clearance
+28,Pinion M1.8 10T,search,posed,0.1999999999999389,0.20000000000005258,clearance
+29,Label,search,posed,0.20826628224898514,0.4838185126750085,clearance
+29,Label,search,posed,0.20826628224896382,0.4838185126750263,clearance
+29,Label,search,posed,0.2082662822489567,0.48381851267503695,clearance
+29,Label,search,same pose again,0.2082662822489567,0.48381851267503695,clearance
+29,Label,search,posed,0.20826628224897803,0.48381851267501563,clearance
+29,Label,search,same pose again,0.20826628224897803,0.48381851267501563,clearance
+29,Label,search,posed,0.20826628224899935,0.4838185126750387,clearance
+29,Label,search,same pose again,0.20826628224899935,0.4838185126750387,clearance
+29,Label,search,posed,0.20826628224899224,0.48381851267502274,clearance
+29,Label,search,same pose again,0.20826628224899224,0.48381851267502274,clearance
+29,Label,search,same pose again,0.20826628224898514,0.4838185126750085,clearance
+29,Label,search,same pose again,0.20826628224896382,0.4838185126750263,clearance
+29,Label,search,posed,0.20826628224899935,0.48381851267500053,clearance
+29,Label,search,posed,0.20826628224897803,0.48381851267499876,clearance
+29,Label,search,same pose again,0.20826628224899935,0.48381851267500053,clearance
+29,Label,search,same pose again,0.20826628224897803,0.48381851267499876,clearance
