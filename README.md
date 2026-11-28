@@ -6,7 +6,9 @@ those faces fit, on which part, and whether the fit is exact or sliding.
 Method: **Complementary Carrier Matching**. Match the surfaces under the faces against their
 flipped counterparts, derive the position, and reject through three checks.
 
-Video: [explainer_small.mp4](explainer_small.mp4) (1 min 50 s), the problem and the method on the lathe below.
+Video: [explainer_small.mp4](explainer_small.mp4) (1 min 50 s), 
+https://github.com/user-attachments/assets/38ced713-ab92-4b50-afda-fee2f71c7919
+Rhe problem and the method on the lathe below.
 
 ## Run it
 
